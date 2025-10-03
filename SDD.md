@@ -223,4 +223,4 @@ sequenceDiagram
 *   [CodeMirror 6](https://codemirror.net/)
 *   [Xterm.js](https://xtermjs.org/)
 *   [Web Serial Polyfill](https://github.com/google/web-serial-polyfill)
-*   [PeerJS](https://peerjs.com/) - WebRTC peer-to-peer connections
+*   [PeerJS](https://peerjs.com/)
