@@ -1,13 +1,19 @@
 # **Software Design Document (SDD)**
 
-## Version
-| Version | Date       | Status   |
-|--------:|------------|----------|
-| 1.0     | 09/04/2024 | Approved |
-| 1.1     | 16/04/2024 | Approved |
+## Version History
+| Version | Date       | Status            |
+|--------:|------------|-------------------|
+| 1.0     | 02/04/2024 | Approved          |
+| 1.1     | 08/04/2024 | Approved          |
+| 1.2     | 16/04/2024 | Approved          |
+| 2.0     | 06/09/2024 | Approved          |
+| 3.0     | -          | Approved          |
+| 4.0     | -          | Approved          |
+| 5.0     | -          | Approved          |
+| 6.0     | 03/09/2025 | Pending Approval  |
 
 ## Reference
-See [[SRS]].
+System Requirement Specification [[SRS]].
 
 ## 1. Introduction
 
