@@ -1,4 +1,3 @@
-# SRS.md
 # **Software Requirement Specification (SRS)**
 
 ## Version History
