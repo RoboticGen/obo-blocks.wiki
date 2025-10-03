@@ -1,3 +1,5 @@
+# Obo Blocks
+
 A Scratch-Blocks → Python learning platform with in-browser execution (Pyodide), MicroPython extension, and ViperIDE integrations.
 
 **Quick links:**  
