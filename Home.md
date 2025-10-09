@@ -10,9 +10,6 @@
 **Obo Blocks** is an educational platform that helps learners transition from basic level **block-based programming** to **Python development** through an intuitive, browser-based interface.  
 It provides seamless **Scratch-to-Python conversion**, **real-time browser execution**, and **direct ESP32 hardware integration** for hands-on learning.
 
-The current phase of development focuses on enhancing hardware interaction by introducing:  
-- **File Management:** upload, view, and manage MicroPython files on ESP32 boards (Obo Play & Obo Car).  
-- **Package Management:** install and maintain custom and official MicroPython libraries directly from the web interface.
 
 ## Documentation Index
 
