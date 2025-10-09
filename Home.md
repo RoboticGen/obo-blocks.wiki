@@ -7,8 +7,7 @@
 
 ## Overview
 
-**Obo Blocks** is an educational platform that helps learners transition from basic level **block-based programming** to **Python development** through an intuitive, browser-based interface.  
-It provides seamless **Scratch-to-Python conversion**, **real-time browser execution**, and **direct ESP32 hardware integration** for hands-on learning.
+**Obo Blocks** is an educational platform that helps learners transition from basic level **block-based programming** to **Python development** through an intuitive, browser-based interface. It provides seamless **Scratch-to-Python conversion**, **real-time browser execution**, and **direct ESP32 hardware integration** for hands-on learning.
 
 
 ## Documentation Index
