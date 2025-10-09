@@ -1,6 +1,6 @@
 # Obo Blocks
 
-> **Scratch-to-Python Converter with File and Package Management**  
+> **Scratch-to-Python Converter with File and Package Management alongside ESP32 integration**  
 > Bridging the gap between visual and text-based programming — empowering students and educators at **Roboticgen Academy** to move from creative coding to real hardware applications with **Obo Play** and **Obo Car**.
 
 ---
