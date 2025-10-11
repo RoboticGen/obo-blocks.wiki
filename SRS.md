@@ -269,7 +269,7 @@ Assumptions:
   - Uploading `.py` files.
   - Listing, renaming, or deleting files.
   - Querying available storage space.
-- Device must run **MicroPython v1.20+*.
+- Device must run *MicroPython v1.20+*.
 
 **Physical Requirements**
 - USB connection or Wi-Fi link between host and ESP32.
